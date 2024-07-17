@@ -8,7 +8,16 @@
 
 ## <a name="what"></a> What Is xgt?
 
+In genomic analyses, genomes with accurate taxonomy are required. xgt is a tool that helps you get such data. xgt does this by querying up-to-date accurate data of GTDB, add query and parsing capability, fast and reliable access.
+
 ## <a name="purpose"></a> What Is xgt for?
+
+xgt is designed to do the following:
+
+* Ease programmatic access to GTDB.  
+* Give powerful and flexible parsing capabilities to GTDB's queries.  
+* Enable fast (meta)data extraction.   
+
 
 ## <a name="problem"></a> What Problem Does xgt Solve?
 
