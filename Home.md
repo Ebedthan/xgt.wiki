@@ -12,9 +12,9 @@
 
 ## <a name="problem"></a> What Problem Does xgt Solve?
 
-The Genome Taxonomy Database (GTDB) stands out as a widely utilized and high-quality resource in genomics, boasting over 500 thousand meticulously curated genomes. However, accessing GTDB solely via its API posed limitations due to its lack of built-in parsing capabilities. `xgt` resolves this issue by introducing parsing and querying functionalities, thereby enhancing accessibility and usability 
+The Genome Taxonomy Database (GTDB) is a key resource in genomics, containing over 500,000 meticulously curated genomes. However, its API's lack of built-in parsing capabilities limited accessibility. `xgt` solves this problem by adding parsing and querying functionalities, making GTDB more accessible and user-friendly.
 
-Moreover, `xgt` addresses the persistent challenge of evaluating results within the framework of established reference databases. By streamlining data extraction and analysis processes, `xgt` empowers researchers to efficiently navigate and utilize the vast repository of genomic information housed within GTDB, ultimately facilitating advancements in various fields of biological research.
+Additionally, `xgt` addresses the challenge of evaluating results against established reference databases. By streamlining data extraction and analysis, `xgt` enables researchers to efficiently navigate and utilize GTDB's extensive genomic information, facilitating advancements in biological research.
 
 ## <a name="principles"></a> What Design Principles Underlie xgt?
 
