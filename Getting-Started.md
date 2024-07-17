@@ -7,8 +7,23 @@
 
 ## Requirements
 
+
 ## Installing from `cargo`
+
+
 
 ## Installing from binaries
 
+
 ## Installing from source
+
+To install from source we recommend cloning the `xgt` repository using [Git](https://www.git-scm.com/).
+
+```
+git clone https://github.com/Ebedthan/xgt.git
+cd xgt
+
+# If default rust install directory is ~/.cargo
+cargo install --path . --root ~/.cargo
+xgt -h
+```
