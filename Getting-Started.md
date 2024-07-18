@@ -8,10 +8,6 @@
 ## Requirements
 
 
-## Installing from `cargo`
-
-
-
 ## Installing from binaries
 
 
