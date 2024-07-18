@@ -1,4 +1,4 @@
-
+![xgt logo](https://github.com/Ebedthan/xgt/blob/main/img/logo_xgt.png)
 
 1. [What Is xgt?](https://github.com/Ebedthan/xgt/wiki#what)
 2. [What Is xgt For?](https://github.com/Ebedthan/xgt/wiki#purpose)
