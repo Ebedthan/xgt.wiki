@@ -28,3 +28,4 @@ Additionally, `xgt` addresses the challenge of evaluating results against establ
 ## <a name="principles"></a> What Design Principles Underlie `xgt`?
 
 ## <a name="how"></a> How Does `xgt` Accomplish Its Goal?
+
